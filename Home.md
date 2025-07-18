@@ -2,7 +2,7 @@
 
 🏠 Welcome to the Sales Engineering Utility Hub
 This central hub is purpose-built to support the full Quote-to-Cash workflow by equipping Sales Engineers with essential templates, tools, and resources for every phase of the process.
-Whether you're qualifying leads, architecting solutions, or collaborating on pricing and proposals, this utility suite simplifies and accelerates your work—allowing you to deliver with precision and confidence.
+Whether you're qualifying leads, architecting solutions, or collaborating on pricing and proposals, this utility suite simplifies and accelerates your work allowing you to deliver with precision and confidence.
 
 
 🔧 What You’ll Find Inside:
