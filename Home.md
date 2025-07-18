@@ -16,3 +16,4 @@ This hub is designed to reduce friction, increase consistency, and help Sales En
 ### Cyber Security
 [SIEM PoC Success Framework](https://github.com/Satish-Archt/Sales-Engineering-Utility-Hub/wiki/SIEM-PoC-Success-Framework)
 
+## Quoting Logic
